@@ -1,0 +1,156 @@
+/* Flipkart-style login page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: #f1f3f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  width: 750px;
+  height: 500px;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Left Section */
+.login-left {
+  background: #2874f0;
+  color: white;
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.login-left p {
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 250px;
+}
+
+.login-left img {
+  margin-top: 40px;
+  width: 200px;
+  align-self: center;
+}
+
+/* Right Section */
+.login-right {
+  flex: 1.2;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-right input {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  outline: none;
+}
+
+.login-right input:focus {
+  border-color: #2874f0;
+}
+
+.text-small {
+  font-size: 12px;
+  color: #878787;
+  line-height: 1.4;
+}
+
+.text-small a {
+  color: #2874f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+button {
+  background: #fb641b;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 2px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #e55a15;
+}
+
+.or {
+  text-align: center;
+  color: #878787;
+  font-size: 13px;
+  position: relative;
+}
+
+.or::before,
+.or::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #e0e0e0;
+}
+
+.or::before {
+  left: 0;
+}
+
+.or::after {
+  right: 0;
+}
+
+.create-account {
+  background: white;
+  color: #2874f0;
+  border: 1px solid #dbdbdb;
+}
+
+.create-account:hover {
+  background: #f1f3f6;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+    width: 90%;
+  }
+
+  .login-left img {
+    width: 150px;
+  }
+}
